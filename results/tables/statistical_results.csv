@@ -1,0 +1,9 @@
+Metric,Value
+Rainy total errors,22
+Restored total errors,15
+Mean error reduction,0.12069
+Bootstrap CI lower,-0.017241
+Bootstrap CI upper,0.258621
+Wilcoxon statistic,28
+Wilcoxon p,0.089555
+Sign test p,0.179565

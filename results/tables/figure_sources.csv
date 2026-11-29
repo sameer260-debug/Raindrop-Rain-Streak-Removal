@@ -1,0 +1,16 @@
+File,Notebook,Zero-based cell index,Output index
+figures/demo_restoration_attention.png,01_Project_Setup.ipynb,38,0
+figures/demo_batch_restoration.png,01_Project_Setup.ipynb,42,0
+figures/test_a_restoration_attention.png,02_Dataset_and_Restoration_Evaluation.ipynb,35,0
+figures/psnr_ssim_comparison.png,02_Dataset_and_Restoration_Evaluation.ipynb,44,0
+figures/per_image_restoration_metrics.png,02_Dataset_and_Restoration_Evaluation.ipynb,45,0
+figures/restoration_improvement_distribution.png,02_Dataset_and_Restoration_Evaluation.ipynb,46,0
+figures/best_worst_restoration.png,02_Dataset_and_Restoration_Evaluation.ipynb,49,0
+figures/published_baseline_comparison.png,02_Dataset_and_Restoration_Evaluation.ipynb,60,0
+figures/yolo_single_comparison.png,03_YOLO_Object_Detection_Evaluation.ipynb,19,0
+figures/detection_summary.png,03_YOLO_Object_Detection_Evaluation.ipynb,33,0
+figures/detection_class_counts.png,03_YOLO_Object_Detection_Evaluation.ipynb,35,0
+figures/detection_confidence.png,03_YOLO_Object_Detection_Evaluation.ipynb,36,0
+figures/proxy_metrics_comparison.png,03_YOLO_Object_Detection_Evaluation.ipynb,49,0
+figures/proxy_detection_errors.png,03_YOLO_Object_Detection_Evaluation.ipynb,50,0
+figures/qualitative_detection_comparison.png,03_YOLO_Object_Detection_Evaluation.ipynb,52,1

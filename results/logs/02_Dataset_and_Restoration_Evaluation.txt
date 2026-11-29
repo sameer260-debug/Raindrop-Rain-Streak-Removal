@@ -1,0 +1,556 @@
+Extracted saved notebook outputs; not a fresh execution. Cell indices are zero-based. Personal Drive paths omitted.
+
+Cell index 2, output 0
+PyTorch version: 2.14.1+cu130
+Device: cuda
+GPU: Tesla T4
+
+
+Cell index 3, output 0
+Repository exists: False
+Pretrained weights exist: False
+Generator defined: False
+Model defined: False
+
+
+Cell index 4, output 0
+Cloning into '/content/DeRaindrop'...
+fatal: could not read Username for 'https://github.com': No such device or address
+
+
+Cell index 5, output 0
+Repository exists: False
+
+Pretrained weights exist: False
+
+
+Cell index 6, output 0
+Cloning into '/content/DeRaindrop'...
+fatal: could not read Username for 'https://github.com': No such device or address
+
+
+Cell index 7, output 0
+Cloning into '/content/DeRaindrop'...
+remote: Enumerating objects: 81, done.
+remote: Counting objects: 100% (16/16), done.
+remote: Compressing objects: 100% (8/8), done.
+remote: Total 81 (delta 10), reused 8 (delta 8), pack-reused 65 (from 1)
+Receiving objects: 100% (81/81), 25.96 MiB | 22.17 MiB/s, done.
+Resolving deltas: 100% (24/24), done.
+
+
+Cell index 8, output 0
+Repository exists: True
+Pretrained weights exist: True
+
+
+Cell index 9, output 0
+total 24M
+-rwxr-xr-x 1 root root 24M Nov 29 13:21 gen.pkl
+demo  metrics.py  models  predict.py  README.md  teaser  weights
+
+
+Cell index 11, output 0
+Generator imported successfully!
+Device: cuda
+
+
+Cell index 12, output 0
+Pretrained model loaded successfully!
+Device: cuda
+Missing keys: []
+Unexpected keys: []
+
+
+Cell index 14, output 0
+Mounted at /content/drive
+
+
+Cell index 15, output 0
+## Attentive Generative Adversarial Network for Raindrop Removal from A Single Image (CVPR'2018)
+
+[Rui Qian](https://rui1996.github.io), [Robby T.Tan](https://tanrobby.github.io), [Wenhan Yang](http://www.icst.pku.edu.cn/struct/people/Wenhan_Yang_files/WenhanYang.html), Jiajun Su and [Jiaying Liu](http://www.icst.pku.edu.cn/struct/people/liujiaying.html) 
+
+[[Paper Link]](https://arxiv.org/abs/1711.10098) [[Project Page]](https://rui1996.github.io/raindrop/raindrop_removal.html) [[Slides]]()(TBA)[[Video]]()(TBA) (CVPR'18 Spotlight) 
+
+### Abstract
+
+Raindrops adhered to a glass window or camera lens can severely hamper the visibility of a background scene and degrade an image considerably. In this paper, we address the problem by visually removing raindrops, and thus transforming a raindrop degraded image into a clean one. The problem is intractable, since first the regions occluded by raindrops are not given. Second, the information about the background scene of the occluded regions is completely lost for most part. To resolve the problem, we apply an attentive generative network using adversarial training. Our main idea is to inject visual attention into both the generative and discriminative networks. During the training, our visual attention learns about raindrop regions and their surroundings. Hence, by injecting this information, the generative network will pay more attention to the raindrop regions and the surrounding structures, and the discriminative network will be able to assess the local consistency of the restored regions. Apart from raindrop removal, this injection of visual attention to both generative and discriminative networks is another contribution of this paper. Our experiments show the effectiveness of our approach, which outperforms the state of the art methods quantitatively and qualitatively.
+
+#### If you find the resource useful, please cite the following :- )
+
+```
+@InProceedings{Qian_2018_CVPR,
+author = {Qian, Rui and Tan, Robby T. and Yang, Wenhan and Su, Jiajun and Liu, Jiaying},
+title = {Attentive Generative Adversarial Network for Raindrop Removal From a Single Image},
+booktitle = {The IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+month = {June},
+year = {2018}
+}
+```
+
+<img src="teaser/demo.png" >       
+
+
+
+## Prerequisites:
+
+1. Linux
+2. Python 2.7
+3. NVIDIA GPU + CUDA CuDNN (CUDA 8.0)
+
+
+
+## Installation:
+
+1. Clone this repo
+2. Install PyTorch and dependencies from http://pytorch.org 
+
+（**Note**: the code is suitable for PyTorch 0.3.1）
+
+
+
+## Demo 
+
+The demo pictures are put under the directory `./demo/input/` and `./demo/output/` is a sample of the ouput of the model. If you want to generate your own, use the following code:
+
+```
+CUDA_VISIBLE_DEVICES=gpu_id python predict.py --mode demo --input_dir ./demo/input/ --output_dir ./demo/output/
+```
+
+
+
+## Dataset
+
+The whole dataset can be find here:
+
+https://drive.google.com/open?id=1e7R76s6vwUJxILOcAsthgDLPSnOrQ49K
+
+
+
+####Training Set:
+
+861 image pairs for training.
+
+
+
+####Testing Set A:
+
+For quantitative evaluation where the alignment of image pairs is good. A subset of testing set B.
+
+
+
+####Testing Set B:
+
+239 image pairs for testing.
+
+ 
+
+## Testing
+
+##### For quantitative evaluation:
+
+Put the test_a dataset under the DeRaindrop directory, and run:
+
+```
+CUDA_VISIBLE_DEVICES=gpu_id python predict.py --mode test --input_dir ./test_a/data/ --gt_dir ./test_a/gt/
+```
+
+Note: Due to the mask of some information such as vehicle license plate number, the `PSNR` drop a little (0.06) compared to the result in the paper.
+
+##### For qualitative evaluation:
+
+Just similar to the demo. Just change the input directory and output directory as you like.
+
+
+
+## Contact
+
+If you have questions, you can contact `qianrui@pku.edu.cn`.
+
+
+
+
+Cell index 17, output 0
+Dataset directory: [Google Drive path omitted]
+
+
+Cell index 19, output 0
+Retrieving folder contents
+
+
+Cell index 19, output 1
+Processing file 1a4ZtiK_Sfuowkc19NjTvlA9on8HEymLF test_a.zip
+Processing file 1guI1E8dVQ2RwY0KY9Htf_R-MM8jTsaha test_b.zip
+Processing file 1fQhdGTGeUjH4FoG3bD-W_LiRq0gOhLeu train.zip
+
+
+Cell index 19, output 2
+Retrieving folder contents completed
+Building directory structure
+Building directory structure completed
+Downloading...
+From (original): https://drive.google.com/uc?id=1a4ZtiK_Sfuowkc19NjTvlA9on8HEymLF
+From (redirected): https://drive.google.com/uc?id=1a4ZtiK_Sfuowkc19NjTvlA9on8HEymLF&confirm=t&uuid=a351e499-d34c-4fa7-9785-7b86cbd12d49
+To: [Google Drive path omitted]
+100%|██████████| 63.7M/63.7M [00:01<00:00, 61.7MB/s]
+Downloading...
+From (original): https://drive.google.com/uc?id=1guI1E8dVQ2RwY0KY9Htf_R-MM8jTsaha
+From (redirected): https://drive.google.com/uc?id=1guI1E8dVQ2RwY0KY9Htf_R-MM8jTsaha&confirm=t&uuid=b83a56ae-64a5-4cce-9d46-f22590f04798
+To: [Google Drive path omitted]
+100%|██████████| 154M/154M [00:02<00:00, 65.4MB/s]
+Downloading...
+From (original): https://drive.google.com/uc?id=1fQhdGTGeUjH4FoG3bD-W_LiRq0gOhLeu
+From (redirected): https://drive.google.com/uc?id=1fQhdGTGeUjH4FoG3bD-W_LiRq0gOhLeu&confirm=t&uuid=1a141f56-0112-41b0-b58e-3d521e6449bc
+To: [Google Drive path omitted]
+100%|██████████| 1.07G/1.07G [00:14<00:00, 74.2MB/s]
+
+
+Cell index 19, output 3
+Dataset download completed!
+
+
+Cell index 19, output 4
+Download completed
+
+
+Cell index 20, output 0
+test_a.zip | Size: 60.79 MB
+test_b.zip | Size: 147.2 MB
+train.zip | Size: 1015.89 MB
+
+
+Cell index 22, output 0
+Test A extracted successfully!
+
+Dataset directory contents:
+__MACOSX
+test_a
+test_a.zip
+test_b.zip
+train.zip
+
+
+Cell index 23, output 0
+raindrop/
+    Files: 3
+    test_a.zip
+    test_b.zip
+    train.zip
+    test_a/
+        gt/
+            Files: 58
+            0_clean.png
+            10_clean.png
+            11_clean.png
+        data/
+            Files: 58
+            0_rain.png
+            10_rain.png
+            11_rain.png
+    __MACOSX/
+        test_a/
+            data/
+                Files: 1
+                ._2_rain.png
+
+
+Cell index 24, output 0
+Rainy directory exists: True
+Clean directory exists: True
+
+Total rainy images: 58
+Total clean images: 58
+
+First five rainy images:
+0_rain.png
+10_rain.png
+11_rain.png
+12_rain.png
+13_rain.png
+
+First five clean images:
+0_clean.png
+10_clean.png
+11_clean.png
+12_clean.png
+13_clean.png
+
+
+Cell index 26, output 0
+Matched image pairs: 58
+Unmatched rainy images: set()
+Unmatched clean images: set()
+
+First five matched pairs:
+0_rain.png <--> 0_clean.png
+1_rain.png <--> 1_clean.png
+2_rain.png <--> 2_clean.png
+3_rain.png <--> 3_clean.png
+4_rain.png <--> 4_clean.png
+
+
+Cell index 27, output 0
+Valid image pairs: 58
+Invalid image pairs: 0
+
+Image resolutions:
+(720, 480) : 55 pairs
+(721, 540) : 1 pairs
+(721, 480) : 2 pairs
+
+Invalid pair details: []
+
+
+Cell index 28, output 0
+<Figure size 1400x2000 with 10 Axes>
+
+Cell index 30, output 0
+Restoration function created successfully!
+
+
+Cell index 32, output 0
+PSNR and SSIM functions created successfully!
+
+
+Cell index 34, output 0
+Image: 0_rain.png
+Original shape: (480, 720, 3)
+Restored shape: (480, 720, 3)
+
+Before Restoration:
+PSNR: 25.4745 dB
+SSIM: 0.8934
+
+After Restoration:
+PSNR: 31.7237 dB
+SSIM: 0.9408
+
+Improvement:
+Delta PSNR: 6.2492 dB
+Delta SSIM: 0.0474
+
+Processing time: 2.1345 seconds
+
+
+Cell index 35, output 0
+<Figure size 2400x600 with 4 Axes>
+
+Cell index 37, output 0
+Evaluation directories created successfully!
+Results location: [Google Drive path omitted]
+
+
+Cell index 38, output 0
+Starting GPU warm-up...
+GPU warm-up completed!
+
+
+Cell index 39, output 0
+Evaluating Test A:   0%|          | 0/58 [00:00<?, ?it/s]
+
+Cell index 39, output 1
+
+Batch evaluation completed!
+Total images processed: 58
+
+
+Cell index 39, output 2
+  Image_ID  Width  Height  PSNR_Before  PSNR_After  Delta_PSNR  SSIM_Before  \
+0        0    720     480    25.474495   31.723736    6.249241     0.893396   
+1        1    720     480    21.843205   30.831388    8.988183     0.829644   
+2        2    720     480    21.219681   29.255233    8.035553     0.827689   
+3        3    720     480    17.920863   31.975036   14.054173     0.805204   
+4        4    720     480    24.650837   32.231650    7.580814     0.830132   
+5        5    720     540    30.132637   30.777019    0.644381     0.924172   
+6        6    720     480    25.995707   31.950927    5.955220     0.835011   
+7        7    720     480    23.149453   30.547840    7.398387     0.821489   
+8        8    720     480    22.464449   30.632164    8.167715     0.827949   
+9        9    720     480    24.657380   29.694208    5.036828     0.821529   
+
+   SSIM_After  Delta_SSIM  Inference_Time_s  
+0    0.940826    0.047431          0.555908  
+1    0.907853    0.078209          0.329136  
+2    0.910050    0.082361          0.340292  
+3    0.902778    0.097574          0.348900  
+4    0.917448    0.087316          0.358766  
+5    0.923447   -0.000725          0.394703  
+6    0.900028    0.065017          0.332388  
+7    0.881291    0.059802          0.330038  
+8    0.896857    0.068908          0.329278  
+9    0.911723    0.090194          0.331960  
+
+Cell index 41, output 0
+      Metric  Before Restoration  After Restoration  Improvement
+0  PSNR (dB)             23.8171            30.9860       7.1689
+1       SSIM              0.8449             0.9108       0.0659
+
+Cell index 42, output 0
+Total images evaluated: 58
+
+Restoration Improvement:
+PSNR improved: 58/58
+SSIM improved: 57/58
+Both improved: 57/58
+PSNR improvement rate: 100.00%
+SSIM improvement rate: 98.28%
+
+Computational Performance:
+Total inference time: 20.0499 seconds
+Average inference time: 0.3457 seconds
+Estimated inference throughput: 2.89 images/sec
+
+
+Cell index 44, output 0
+<Figure size 1200x500 with 2 Axes>
+
+Cell index 45, output 0
+<Figure size 1600x1000 with 2 Axes>
+
+Cell index 46, output 0
+<Figure size 1400x500 with 2 Axes>
+
+Cell index 48, output 0
+Top 5 images by PSNR improvement:
+
+
+Cell index 48, output 1
+   Image_ID  PSNR_Before  PSNR_After  Delta_PSNR
+3         3    17.920863   31.975036   14.054173
+38       38    20.323033   30.593515   10.270482
+42       42    23.305216   33.045414    9.740198
+27       27    21.427373   30.887148    9.459775
+36       36    21.411364   30.640460    9.229096
+
+Cell index 48, output 2
+
+Bottom 5 images by PSNR improvement:
+
+
+Cell index 48, output 3
+   Image_ID  PSNR_Before  PSNR_After  Delta_PSNR
+5         5    30.132637   30.777019    0.644381
+34       34    29.856163   33.550920    3.694757
+13       13    26.600590   30.516545    3.915954
+56       56    26.609975   31.010382    4.400407
+39       39    27.416214   32.033005    4.616791
+
+Cell index 48, output 4
+
+Images with decreased SSIM:
+
+
+Cell index 48, output 5
+  Image_ID  SSIM_Before  SSIM_After  Delta_SSIM
+5        5     0.924172    0.923447   -0.000725
+
+Cell index 49, output 0
+<Figure size 2200x1300 with 12 Axes>
+
+Cell index 51, output 0
+import skimage
+import cv2
+from skimage.measure import compare_psnr, compare_ssim
+
+
+def calc_psnr(im1, im2):
+    im1_y = cv2.cvtColor(im1, cv2.COLOR_BGR2YCR_CB)[:, :, 0]
+    im2_y = cv2.cvtColor(im2, cv2.COLOR_BGR2YCR_CB)[:, :, 0]
+    return compare_psnr(im1_y, im2_y)
+
+def calc_ssim(im1, im2):
+    im1_y = cv2.cvtColor(im1, cv2.COLOR_BGR2YCR_CB)[:, :, 0]
+    im2_y = cv2.cvtColor(im2, cv2.COLOR_BGR2YCR_CB)[:, :, 0]
+    return compare_ssim(im1_y, im2_y)
+
+
+Cell index 53, output 0
+Original evaluation metrics implemented successfully!
+
+
+Cell index 54, output 0
+Original Protocol Evaluation:   0%|          | 0/58 [00:00<?, ?it/s]
+
+Cell index 54, output 1
+
+Original protocol evaluation completed!
+Total images evaluated: 58
+
+
+Cell index 54, output 2
+  Image_ID  PSNR_Y_Before  PSNR_Y_After  Delta_PSNR_Y  SSIM_Y_Before  \
+0        0      25.852091     32.078888      6.226797       0.900653   
+1        1      22.228761     31.698325      9.469564       0.839300   
+2        2      21.613481     30.151236      8.537755       0.842583   
+3        3      17.928370     32.922567     14.994198       0.814649   
+4        4      24.858793     32.791813      7.933020       0.835339   
+5        5      30.219606     30.658571      0.438965       0.925300   
+6        6      26.114750     32.053838      5.939088       0.836579   
+7        7      23.381179     31.008693      7.627514       0.829073   
+8        8      22.485875     30.960023      8.474148       0.821011   
+9        9      25.194077     30.215280      5.021204       0.827156   
+
+   SSIM_Y_After  Delta_SSIM_Y  
+0      0.948691      0.048038  
+1      0.918905      0.079605  
+2      0.926935      0.084352  
+3      0.916426      0.101776  
+4      0.925109      0.089771  
+5      0.923392     -0.001908  
+6      0.904423      0.067844  
+7      0.892717      0.063644  
+8      0.901173      0.080162  
+9      0.922360      0.095205  
+
+Cell index 55, output 0
+        Metric  Before Restoration  After Restoration  Improvement
+0  PSNR-Y (dB)             24.0966            31.6324       7.5358
+1       SSIM-Y              0.8511             0.9221       0.0710
+
+Cell index 56, output 0
+             Evaluation Protocol  PSNR Before  PSNR After  SSIM Before  \
+0         Full-colour evaluation      23.8171     30.9860       0.8449   
+1  Original Y-channel evaluation      24.0966     31.6324       0.8511   
+
+   SSIM After  
+0      0.9108  
+1      0.9221  
+
+Cell index 57, output 0
+Saved Experimental Results:
+
+restored/
+Total files: 58
+
+attention_maps/
+Total files: 116
+
+metrics/
+Total files: 5
+   evaluation_protocol_comparison.csv
+   test_a_evaluation.csv
+   test_a_original_protocol.csv
+   test_a_original_summary.csv
+   test_a_summary.csv
+
+comparisons/
+Total files: 4
+   average_metrics_comparison.png
+   best_worst_cases.png
+   improvement_distribution.png
+   per_image_metrics.png
+
+
+
+Cell index 59, output 0
+                   Method     PSNR    SSIM      Source
+0                 Eigen13  28.5900  0.6726   Published
+1                 Pix2Pix  30.1400  0.8299   Published
+2             Autoencoder  29.2500  0.7853   Published
+3         Autoencoder + D  30.8800  0.8670   Published
+4        Autoencoder + AD  30.6000  0.8710   Published
+5  Original Attentive GAN  31.5700  0.9023   Published
+6        Our Reproduction  31.6324  0.9221  Reproduced
+
+Cell index 60, output 0
+<Figure size 1800x700 with 2 Axes>

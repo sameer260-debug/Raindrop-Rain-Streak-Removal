@@ -1,0 +1,8 @@
+Metric,Value
+Test B pairs,249
+Detected overlaps,24
+Overlap-filtered pairs,225
+CPU benchmark images,5
+Mean CPU seconds per image,28.56
+CPU/GPU consistency SSIM,0.9999998080178609
+Full evaluation,Incomplete

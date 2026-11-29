@@ -1,0 +1,5 @@
+Protocol,Metric,Rainy,Restored
+Full colour,PSNR (dB),23.8171,30.986
+Full colour,SSIM,0.8449,0.9108
+Y channel,PSNR (dB),24.0966,31.6324
+Y channel,SSIM,0.8511,0.9221

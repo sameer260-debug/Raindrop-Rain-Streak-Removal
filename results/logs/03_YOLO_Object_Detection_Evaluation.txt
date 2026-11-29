@@ -1,0 +1,931 @@
+Extracted saved notebook outputs; not a fresh execution. Cell indices are zero-based. Personal Drive paths omitted.
+
+Cell index 2, output 0
+PyTorch version: 2.14.1+cu130
+Device: cuda
+GPU: Tesla T4
+PyTorch version: 2.14.1+cu130
+Device: cuda
+GPU: Tesla T4
+
+
+Cell index 3, output 0
+Mounted at /content/drive
+
+
+Cell index 4, output 0
+Rainy directory exists: True
+Rainy images: 58
+
+Clean directory exists: True
+Clean images: 58
+
+Restored directory exists: True
+Restored images: 58
+
+
+
+Cell index 7, output 0
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings
+Ultralytics version: 8.4.220
+YOLO imported successfully!
+
+
+Cell index 8, output 0
+Downloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8n.pt to 'yolov8n.pt': 100% ━━━━━━━━━━━━ 6.2MB 68.1MB/s 0.1s
+YOLOv8n loaded successfully!
+Device: cuda:0
+Number of classes: 80
+
+
+Cell index 10, output 0
+
+Rainy images:
+Total: 58
+0_rain.png
+10_rain.png
+11_rain.png
+12_rain.png
+13_rain.png
+
+Restored images:
+Total: 58
+0_restored.png
+10_restored.png
+11_restored.png
+12_restored.png
+13_restored.png
+
+Clean images:
+Total: 58
+0_clean.png
+10_clean.png
+11_clean.png
+12_clean.png
+13_clean.png
+
+
+Cell index 11, output 0
+Available YOLOv8 object classes:
+
+0: person
+1: bicycle
+2: car
+3: motorcycle
+4: airplane
+5: bus
+6: train
+7: truck
+8: boat
+9: traffic light
+10: fire hydrant
+11: stop sign
+12: parking meter
+13: bench
+14: bird
+15: cat
+16: dog
+17: horse
+18: sheep
+19: cow
+20: elephant
+21: bear
+22: zebra
+23: giraffe
+24: backpack
+25: umbrella
+26: handbag
+27: tie
+28: suitcase
+29: frisbee
+30: skis
+31: snowboard
+32: sports ball
+33: kite
+34: baseball bat
+35: baseball glove
+36: skateboard
+37: surfboard
+38: tennis racket
+39: bottle
+40: wine glass
+41: cup
+42: fork
+43: knife
+44: spoon
+45: bowl
+46: banana
+47: apple
+48: sandwich
+49: orange
+50: broccoli
+51: carrot
+52: hot dog
+53: pizza
+54: donut
+55: cake
+56: chair
+57: couch
+58: potted plant
+59: bed
+60: dining table
+61: toilet
+62: tv
+63: laptop
+64: mouse
+65: remote
+66: keyboard
+67: cell phone
+68: microwave
+69: oven
+70: toaster
+71: sink
+72: refrigerator
+73: book
+74: clock
+75: vase
+76: scissors
+77: teddy bear
+78: hair drier
+79: toothbrush
+
+
+Cell index 12, output 0
+YOLO inference configuration:
+Confidence threshold: 0.25
+IoU threshold: 0.45
+Inference image size: 640
+Inference device: 0
+
+
+Cell index 13, output 0
+Matched image triplets: 58
+
+First five matched triplets:
+0 | 0_rain.png | 0_restored.png | 0_clean.png
+1 | 1_rain.png | 1_restored.png | 1_clean.png
+2 | 2_rain.png | 2_restored.png | 2_clean.png
+3 | 3_rain.png | 3_restored.png | 3_clean.png
+4 | 4_rain.png | 4_restored.png | 4_clean.png
+
+Unmatched image IDs:
+Rainy: set()
+Restored: set()
+Clean: set()
+
+
+Cell index 14, output 0
+Valid triplets: 58
+Invalid triplets: 0
+Invalid IDs: []
+
+Triplets requiring alignment: 3
+Alignment IDs: [5, 21, 26]
+
+
+Cell index 16, output 0
+YOLO detection function created successfully!
+
+
+Cell index 18, output 0
+Image ID: 1
+
+Object detection completed successfully!
+
+Rainy image detections: 3
+Restored image detections: 3
+Clean image detections: 3
+
+
+Cell index 19, output 0
+<Figure size 2100x700 with 3 Axes>
+
+Cell index 20, output 0
+               Condition  Objects_Detected  Mean_Confidence  Inference_Time_ms
+0            Rainy Image                 3           0.7252             6.6918
+1         Restored Image                 3           0.8105             8.7866
+2  Clean Reference Image                 3           0.8333             6.3579
+
+Cell index 21, output 0
+               Condition  Class_ID Object_Class  Confidence
+0            Rainy Image         2          car      0.8305
+1            Rainy Image         2          car      0.7145
+2            Rainy Image         2          car      0.6305
+3         Restored Image         2          car      0.9166
+4         Restored Image         2          car      0.8491
+5         Restored Image         2          car      0.6656
+6  Clean Reference Image         2          car      0.9059
+7  Clean Reference Image         2          car      0.8389
+8  Clean Reference Image         2          car      0.7552
+
+Cell index 23, output 0
+YOLO output directories created successfully!
+Results directory: [Google Drive path omitted]
+
+
+Cell index 24, output 0
+Single-image experimental results saved successfully!
+
+
+Cell index 25, output 0
+YOLO Batch Evaluation:   0%|          | 0/58 [00:00<?, ?it/s]
+
+Cell index 25, output 1
+
+Batch YOLO evaluation completed!
+Total image triplets: 58
+Total images processed: 174
+Total object detections: 182
+Total processing time: 14.28 seconds
+
+
+Cell index 25, output 2
+   Image_ID Condition  Objects_Detected  Mean_Confidence  Inference_Time_ms
+0         0     rainy                 1           0.2632             9.0435
+1         0  restored                 0              NaN             6.5801
+2         0     clean                 0              NaN            18.2163
+3         1     rainy                 3           0.7252            13.6445
+4         1  restored                 3           0.8105            12.7150
+5         1     clean                 3           0.8333            22.1303
+6         2     rainy                 0              NaN            19.8890
+7         2  restored                 1           0.3797            41.3036
+8         2     clean                 1           0.3829            14.5106
+
+Cell index 26, output 0
+Batch evaluation results saved successfully!
+
+Saved detection images:
+Rainy: 58
+Restored: 58
+Clean: 58
+
+Total evaluation records: 174
+
+
+Cell index 28, output 0
+Batch evaluation records: 174
+Individual object detections: 182
+
+Records per condition:
+Condition
+rainy       58
+restored    58
+clean       58
+Name: count, dtype: int64
+
+Duplicate image-condition records:
+0
+
+Total detections from batch records:
+182
+
+Total detections from object records:
+182
+
+All validation checks passed!
+
+
+Cell index 29, output 0
+  Condition  Total_Images  Total_Detections  Images_With_Detections  \
+0     Rainy            58                61                      30   
+1  Restored            58                62                      33   
+2     Clean            58                59                      31   
+
+   Images_Without_Detections  Mean_Objects_Per_Image  Mean_Object_Confidence  \
+0                         28                  1.0517                  0.6319   
+1                         25                  1.0690                  0.6581   
+2                         27                  1.0172                  0.6711   
+
+   Mean_Image_Confidence  Mean_Inference_Time_ms  
+0                 0.6266                 10.6278  
+1                 0.6442                  9.6109  
+2                 0.6550                  8.6572  
+
+Cell index 30, output 0
+                   Metric    Rainy  Restored    Clean  Absolute_Change  \
+0        Total_Detections  61.0000   62.0000  59.0000           1.0000   
+1  Images_With_Detections  30.0000   33.0000  31.0000           3.0000   
+2  Mean_Objects_Per_Image   1.0517    1.0690   1.0172           0.0172   
+3  Mean_Object_Confidence   0.6319    0.6581   0.6711           0.0262   
+4   Mean_Image_Confidence   0.6266    0.6442   0.6550           0.0176   
+
+   Percentage_Change  
+0             1.6393  
+1            10.0000  
+2             1.6393  
+3             4.1511  
+4             2.8132  
+
+Cell index 31, output 0
+Statistical summaries saved successfully!
+
+
+Cell index 33, output 0
+<Figure size 1500x1000 with 4 Axes>
+
+Cell index 34, output 0
+Total unique object classes: 15
+
+
+Cell index 34, output 1
+               Rainy  Restored  Clean  Detection_Change
+Object_Class                                           
+car               35        35     35                 0
+fire hydrant       5         4      5                -1
+truck              4         3      5                -1
+person             6         3      2                -3
+motorcycle         2         2      2                 0
+refrigerator       2         2      2                 0
+bench              3         3      2                 0
+traffic light      1         2      2                 1
+orange             1         1      1                 0
+vase               0         0      1                 0
+potted plant       0         1      1                 1
+sports ball        1         2      1                 1
+boat               0         1      0                 1
+stop sign          0         2      0                 2
+toilet             1         1      0                 0
+
+Cell index 34, output 2
+
+Class-wise detection statistics saved!
+
+
+Cell index 35, output 0
+<Figure size 1500x700 with 1 Axes>
+
+Cell index 36, output 0
+<Figure size 1600x600 with 2 Axes>
+
+Cell index 37, output 0
+Total images: 58
+
+Detection count changes:
+Increased: 7
+Unchanged: 44
+Decreased: 7
+
+Images with increased detection counts:
+
+
+Cell index 37, output 1
+Condition  rainy  restored  clean  Detection_Change
+Image_ID                                           
+2              0         1      1                 1
+9              0         1      1                 1
+22             0         1      0                 1
+23             0         1      0                 1
+29             0         1      0                 1
+30             0         2      2                 2
+51             3         4      2                 1
+
+Cell index 37, output 2
+
+Images with decreased detection counts:
+
+
+Cell index 37, output 3
+Condition  rainy  restored  clean  Detection_Change
+Image_ID                                           
+0              1         0      0                -1
+3              1         0      0                -1
+37             1         0      0                -1
+39             3         2      2                -1
+43             6         5      5                -1
+49             3         2      2                -1
+53             3         2      2                -1
+
+Cell index 39, output 0
+IoU function created successfully!
+
+Function verification:
+Identical boxes: 1.0
+Non-overlapping boxes: 0.0
+Partially overlapping boxes: 0.14285714285714285
+
+
+Cell index 40, output 0
+Total bounding boxes: 182
+
+Missing bounding box values:
+X1    0
+Y1    0
+X2    0
+Y2    0
+dtype: int64
+
+Invalid bounding boxes: 0
+
+Bounding box samples:
+
+
+Cell index 40, output 1
+   Image_ID Condition  Class_ID Object_Class  Confidence          X1  \
+0         0     rainy        13        bench    0.263199    0.070518   
+1         1     rainy         2          car    0.830543    8.157280   
+2         1     rainy         2          car    0.714462    0.228704   
+3         1     rainy         2          car    0.630483  504.431030   
+4         1  restored         2          car    0.916645    0.278006   
+5         1  restored         2          car    0.849113    8.983864   
+6         1  restored         2          car    0.665595  502.293549   
+7         1     clean         2          car    0.905889    0.291172   
+8         1     clean         2          car    0.838926   23.017937   
+9         1     clean         2          car    0.755220  501.329010   
+
+           Y1          X2          Y2  
+0  195.558731  132.326309  333.259918  
+1  109.318436  719.508240  328.287201  
+2  124.795837  267.000275  347.767975  
+3  111.453545  719.547791  289.375977  
+4  119.721169  268.278198  345.350647  
+5  110.105591  719.149536  327.413330  
+6  110.590935  719.588013  285.453156  
+7  121.899071  267.924957  345.607880  
+8  110.308746  719.003052  325.907043  
+9  110.491936  719.593323  285.560455  
+
+Cell index 40, output 2
+
+Image triplets requiring alignment:
+
+
+Cell index 40, output 3
+    Image_ID Condition  Class_ID  Object_Class  Confidence          X1  \
+51        21     rainy        10  fire hydrant    0.642450  188.646683   
+52        21  restored        10  fire hydrant    0.838444  188.904755   
+53        21     clean        10  fire hydrant    0.874028  188.758087   
+72        26     rainy         7         truck    0.539766  684.354858   
+73        26  restored         7         truck    0.646491  684.400452   
+74        26     clean         7         truck    0.590798  684.241516   
+
+            Y1          X2          Y2  
+51  250.149368  239.432770  321.576355  
+52  250.271362  238.151459  318.758942  
+53  250.203751  238.237289  333.915344  
+72  346.701477  719.683350  408.246185  
+73  346.928802  719.692505  408.101898  
+74  347.379425  719.714294  407.528595  
+
+Cell index 40, output 4
+
+Bounding box validation passed!
+
+
+Cell index 41, output 0
+One-to-one detection matching function created!
+IoU threshold: 0.50
+Class-aware matching: Enabled
+Matching algorithm: Hungarian assignment
+
+
+Cell index 42, output 0
+Image ID: 1
+
+
+Cell index 42, output 1
+  Condition  Proxy_TP  Proxy_FP  Proxy_FN  Mean_IoU
+0     Rainy         3         0         0    0.9656
+1  Restored         3         0         0    0.9849
+
+Cell index 42, output 2
+
+Rainy-to-clean matches:
+
+
+Cell index 42, output 3
+   Prediction_Index  Reference_Index  Class_ID       IoU  \
+0                 0                1         2  0.963339   
+1                 1                0         2  0.974042   
+2                 2                2         2  0.959554   
+
+   Prediction_Confidence  Reference_Confidence  
+0               0.830543              0.838926  
+1               0.714462              0.905889  
+2               0.630483              0.755220  
+
+Cell index 42, output 4
+
+Restored-to-clean matches:
+
+
+Cell index 42, output 5
+   Prediction_Index  Reference_Index  Class_ID       IoU  \
+0                 0                0         2  0.987869   
+1                 1                1         2  0.972323   
+2                 2                2         2  0.994383   
+
+   Prediction_Confidence  Reference_Confidence  
+0               0.916645              0.905889  
+1               0.849113              0.838926  
+2               0.665595              0.755220  
+
+Cell index 43, output 0
+
+Image ID: 5
+Rainy dimensions: (721, 540)
+Clean dimensions: (721, 540)
+Restored dimensions: (720, 540)
+Restored path: [Google Drive path omitted]
+Restored dimensions: (720, 540)
+Restored path: [Google Drive path omitted]
+
+Image ID: 21
+Rainy dimensions: (721, 480)
+Clean dimensions: (721, 480)
+Restored dimensions: (720, 480)
+Restored path: [Google Drive path omitted]
+Restored dimensions: (720, 480)
+Restored path: [Google Drive path omitted]
+
+Image ID: 26
+Rainy dimensions: (721, 480)
+Clean dimensions: (721, 480)
+Restored dimensions: (720, 480)
+Restored path: [Google Drive path omitted]
+Restored dimensions: (720, 480)
+Restored path: [Google Drive path omitted]
+
+Dimension verification completed!
+
+
+Cell index 44, output 0
+
+Function: detect_objects
+def detect_objects(image_path):
+
+    # Read image in BGR format
+    image = cv2.imread(str(image_path))
+
+    if image is None:
+        raise ValueError(f"Cannot read {image_path}")
+
+    # Consistent spatial alignment
+    h, w = image.shape[:2]
+
+    image = image[
+        :h // 4 * 4,
+        :w // 4 * 4
+    ].copy()
+
+    # Run YOLO inference
+    results = yolo_model.predict(
+        source=image,
+        conf=CONF_THRESHOLD,
+        iou=IOU_THRESHOLD,
+        imgsz=IMAGE_SIZE,
+        device=YOLO_DEVICE,
+        verbose=False
+    )
+
+    result = results[0]
+
+    detections = []
+
+    for box in result.boxes:
+
+        class_id = int(box.cls.item())
+
+        detections.append({
+            "class_id": class_id,
+            "class_name": yolo_model.names[class_id],
+            "confidence": float(box.conf.item()),
+            "bbox": box.xyxy[0].cpu().tolist()
+        })
+
+    annotated_image = result.plot()
+
+    inference_time = result.speed["inference"] / 1000
+
+    return {
+        "image": image,
+        "annotated_image": annotated_image,
+        "detections": detections,
+        "object_count": len(detections),
+        "mean_confidence": (
+            np.mean([
+                d["confidence"] for d in detections
+            ])
+            if detections else np.nan
+        ),
+        "inference_time": inference_time
+    }
+
+
+Function: match_detections
+def match_detections(
+    predictions,
+    references,
+    iou_threshold=0.50
+):
+
+    predictions = predictions.reset_index(drop=True)
+    references = references.reset_index(drop=True)
+
+    n_pred = len(predictions)
+    n_ref = len(references)
+
+    iou_matrix = np.zeros((n_pred, n_ref))
+
+    for i, pred in predictions.iterrows():
+
+        for j, ref in references.iterrows():
+
+            if pred["Class_ID"] != ref["Class_ID"]:
+                continue
+
+            pred_box = pred[bbox_columns].to_numpy()
+            ref_box = ref[bbox_columns].to_numpy()
+
+            iou_matrix[i, j] = calculate_iou(
+                pred_box, ref_box
+            )
+
+    matches = []
+
+    if n_pred > 0 and n_ref > 0:
+
+        valid = iou_matrix >= iou_threshold
+
+        # Prioritize the number of valid matches,
+        # then maximize their total IoU.
+
+        bonus = min(n_pred, n_ref) + 1
+
+        scores = np.where(
+            valid,
+            bonus + iou_matrix,
+            0
+        )
+
+        rows, cols = linear_sum_assignment(-scores)
+
+        for i, j in zip(rows, cols):
+
+            if valid[i, j]:
+
+                matches.append({
+                    "Prediction_Index": i,
+                    "Reference_Index": j,
+                    "Class_ID": predictions.iloc[i]["Class_ID"],
+                    "IoU": iou_matrix[i, j],
+                    "Prediction_Confidence":
+                        predictions.iloc[i]["Confidence"],
+                    "Reference_Confidence":
+                        references.iloc[j]["Confidence"]
+                })
+
+    tp = len(matches)
+    fp = n_pred - tp
+    fn = n_ref - tp
+
+    return {
+        "TP": tp,
+        "FP": fp,
+        "FN": fn,
+        "Matches": matches,
+        "Mean_IoU": np.mean(
+            [m["IoU"] for m in matches]
+        ) if matches else np.nan
+    }
+
+
+
+Cell index 45, output 0
+Using dataframe: objects_df
+
+
+Cell index 45, output 1
+Evaluating detection agreement:   0%|          | 0/58 [00:00<?, ?it/s]
+
+Cell index 45, output 2
+
+Full dataset matching completed!
+Total images evaluated: 58
+Matching records: 116
+Matched bounding boxes: 102
+
+
+Cell index 45, output 3
+   Image_ID Condition  Predicted_Objects  Reference_Objects  Proxy_TP  \
+0         0     rainy                  1                  0         0   
+1         0  restored                  0                  0         0   
+2         1     rainy                  3                  3         3   
+3         1  restored                  3                  3         3   
+4         2     rainy                  0                  1         0   
+5         2  restored                  1                  1         1   
+6         3     rainy                  1                  0         0   
+7         3  restored                  0                  0         0   
+8         4     rainy                  3                  3         3   
+9         4  restored                  3                  3         3   
+
+   Proxy_FP  Proxy_FN  Mean_IoU  
+0         1         0       NaN  
+1         0         0       NaN  
+2         0         0  0.965645  
+3         0         0  0.984858  
+4         0         1       NaN  
+5         0         0  0.971229  
+6         1         0       NaN  
+7         0         0       NaN  
+8         0         0  0.971085  
+9         0         0  0.986169  
+
+Cell index 46, output 0
+  Condition  Proxy_TP  Proxy_FP  Proxy_FN  Proxy_Precision  Proxy_Recall  \
+0     Rainy        49        12        10           0.8033        0.8305   
+1  Restored        53         9         6           0.8548        0.8983   
+
+   Proxy_F1  Mean_IoU  
+0    0.8167    0.9464  
+1    0.8760    0.9657  
+
+Cell index 47, output 0
+All matching validation checks passed!
+Rainy detections: 61
+Restored detections: 62
+Clean reference detections: 59
+IoU matching threshold: 0.50
+Class-aware matching: Enabled
+One-to-one matching: Enabled
+
+
+Cell index 48, output 0
+            Metric   Rainy  Restored  Absolute_Improvement  \
+0  Proxy_Precision  0.8033    0.8548                0.0516   
+1     Proxy_Recall  0.8305    0.8983                0.0678   
+2         Proxy_F1  0.8167    0.8760                0.0594   
+3         Mean_IoU  0.9464    0.9657                0.0193   
+
+   Relative_Improvement_Percent  
+0                        6.4187  
+1                        8.1633  
+2                        7.2694  
+3                        2.0435  
+
+Cell index 49, output 0
+<Figure size 1200x600 with 1 Axes>
+
+Cell index 50, output 0
+<Figure size 1100x600 with 1 Axes>
+
+Cell index 51, output 0
+Total images: 58
+
+Detection error analysis:
+Improved: 10
+Unchanged: 44
+Degraded: 4
+
+Images with reduced detection errors:
+
+
+Cell index 51, output 1
+          Rainy_TP  Restored_TP  Rainy_FP  Restored_FP  Rainy_FN  Restored_FN  \
+Image_ID                                                                        
+0                0            0         1            0         0            0   
+2                0            1         0            0         1            0   
+3                0            0         1            0         0            0   
+9                0            1         0            0         1            0   
+30               0            2         0            0         2            0   
+37               0            0         1            0         0            0   
+39               2            2         1            0         0            0   
+43               4            4         2            1         1            1   
+49               2            2         1            0         0            0   
+53               2            2         1            0         0            0   
+
+          Rainy_Errors  Restored_Errors  Error_Reduction  
+Image_ID                                                  
+0                    1                0                1  
+2                    1                0                1  
+3                    1                0                1  
+9                    1                0                1  
+30                   2                0                2  
+37                   1                0                1  
+39                   1                0                1  
+43                   3                2                1  
+49                   1                0                1  
+53                   1                0                1  
+
+Cell index 51, output 2
+
+Images with increased detection errors:
+
+
+Cell index 51, output 3
+          Rainy_TP  Restored_TP  Rainy_FP  Restored_FP  Rainy_FN  Restored_FN  \
+Image_ID                                                                        
+22               0            0         0            1         0            0   
+23               0            0         0            1         0            0   
+29               0            0         0            1         0            0   
+51               2            2         1            2         0            0   
+
+          Rainy_Errors  Restored_Errors  Error_Reduction  
+Image_ID                                                  
+22                   0                1               -1  
+23                   0                1               -1  
+29                   0                1               -1  
+51                   1                2               -1  
+
+Cell index 52, output 0
+Rainy images found: 58
+Restored images found: 58
+Clean images found: 58
+
+
+Cell index 52, output 1
+<Figure size 1800x1900 with 15 Axes>
+
+Cell index 52, output 2
+
+All 15 comparison images loaded successfully!
+Qualitative comparison figure saved successfully!
+
+
+Cell index 53, output 0
+                               0
+Total_Images           58.000000
+Improved               10.000000
+Unchanged              44.000000
+Degraded                4.000000
+Rainy_Total_Errors     22.000000
+Restored_Total_Errors  15.000000
+Mean_Error_Reduction    0.120690
+Bootstrap_CI_Lower     -0.017241
+Bootstrap_CI_Upper      0.258621
+Wilcoxon_Statistic     28.000000
+Wilcoxon_P_Value        0.089555
+Sign_Test_P_Value       0.179565
+
+Cell index 53, output 1
+
+Statistical interpretation:
+Wilcoxon: Not statistically significant
+Exact sign test: Not statistically significant
+Mean error reduction: 0.1207
+95% bootstrap CI: [-0.0172, 0.2586]
+
+
+Cell index 54, output 0
+Saved: proxy_detection_summary.csv
+Saved: proxy_metric_improvements.csv
+Saved: per_image_detection_matching.csv
+Saved: per_image_error_analysis.csv
+Saved: statistical_significance.csv
+Saved: proxy_metrics_comparison.png
+Saved: proxy_detection_errors.png
+
+All requested results exported!
+
+
+Cell index 55, output 0
+============================================================
+PHASE 5: DOWNSTREAM OBJECT DETECTION EVALUATION
+============================================================
+
+Images evaluated: 58
+Total inference images: 174
+Object detector: YOLOv8n
+
+Proxy evaluation results:
+
+
+Cell index 55, output 1
+  Condition  Proxy_TP  Proxy_FP  Proxy_FN  Proxy_Precision  Proxy_Recall  \
+0     Rainy        49        12        10           0.8033        0.8305   
+1  Restored        53         9         6           0.8548        0.8983   
+
+   Proxy_F1  Mean_IoU  
+0    0.8167    0.9464  
+1    0.8760    0.9657  
+
+Cell index 55, output 2
+
+Statistical results:
+
+
+Cell index 55, output 3
+                               0
+Total_Images           58.000000
+Improved               10.000000
+Unchanged              44.000000
+Degraded                4.000000
+Rainy_Total_Errors     22.000000
+Restored_Total_Errors  15.000000
+Mean_Error_Reduction    0.120690
+Bootstrap_CI_Lower     -0.017241
+Bootstrap_CI_Upper      0.258621
+Wilcoxon_Statistic     28.000000
+Wilcoxon_P_Value        0.089555
+Sign_Test_P_Value       0.179565
+
+Cell index 55, output 4
+
+Saved result directories:
+comparisons: 7 files
+detections: 174 files
+metrics: 13 files
+
+All final validation checks passed!
+Phase 5 computational experiments completed.

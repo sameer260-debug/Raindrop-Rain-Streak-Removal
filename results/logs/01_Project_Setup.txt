@@ -1,0 +1,544 @@
+Extracted saved notebook outputs; not a fresh execution. Cell indices are zero-based. Personal Drive paths omitted.
+
+Cell index 1, output 0
+Hello! My Rain Removal Project has started.
+Project: Raindrop and Rain-Streak Removal
+Developer: [author]
+
+
+Cell index 2, output 0
+Python version: 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]
+PyTorch version: 2.14.1+cu130
+NumPy version: 2.4.6
+Pandas version: 2.2.3
+OpenCV version: 4.14.0
+Matplotlib version: 3.10.0
+
+GPU is available!
+GPU Name: Tesla T4
+
+
+Cell index 3, output 0
+Random seed: 42
+Reproducibility settings configured.
+
+
+Cell index 4, output 0
+Project folders created successfully!
+data/raw/day
+data/raw/night
+data/processed/day
+data/processed/night
+src
+notebooks
+scripts
+configs
+results/tables
+results/figures
+results/comparisons
+docs
+tests
+
+
+Cell index 7, output 0
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+datasets 4.8.5 requires huggingface-hub<2.0,>=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.
+
+
+Cell index 9, output 0
+Hugging Face Hub version: 1.33.0
+Datasets version: 4.8.5
+
+Libraries imported successfully!
+
+
+Cell index 10, output 0
+Starting dataset download...
+
+
+Cell index 10, output 1
+Downloading bytes:           |  0.00B            
+
+Cell index 10, output 2
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+
+Cell index 10, output 3
+Fetching 2340 files:   0%|          | 0/2340 [00:00<?, ?it/s]
+
+Cell index 10, output 4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+
+Cell index 10, output 5
+Dataset downloaded successfully!
+Location: /content/raindrop_dataset
+
+
+Cell index 11, output 0
+DATASET STRUCTURE
+
+
+Folder: train
+Status: Found
+data : 861 files
+gt : 861 files
+
+Folder: test_a
+Status: Found
+data : 58 files
+gt : 58 files
+
+Folder: test_b
+Status: Found
+data : 249 files
+gt : 249 files
+
+
+Cell index 12, output 0
+Image processing libraries imported successfully!
+
+
+Cell index 13, output 0
+<Figure size 800x600 with 1 Axes>
+
+Cell index 13, output 1
+Image filename: 0_rain.png
+Image dimensions: (720, 480)
+
+
+Cell index 14, output 0
+Matched image pairs: 0
+No matching filenames found.
+We will inspect the naming convention before pairing.
+
+
+Cell index 15, output 0
+RAINY IMAGE FILENAMES:
+0_rain.png
+100_rain.png
+101_rain.png
+102_rain.png
+103_rain.png
+104_rain.png
+105_rain.png
+106_rain.png
+107_rain.png
+108_rain.png
+109_rain.png
+10_rain.png
+110_rain.png
+111_rain.png
+112_rain.png
+
+CLEAN IMAGE FILENAMES:
+0_clean.png
+100_clean.png
+101_clean.png
+102_clean.png
+103_clean.png
+104_clean.png
+105_clean.png
+106_clean.png
+107_clean.png
+108_clean.png
+109_clean.png
+10_clean.png
+110_clean.png
+111_clean.png
+112_clean.png
+
+Total rainy files: 861
+Total clean files: 861
+
+
+Cell index 16, output 0
+Total matched pairs: 861
+
+
+Cell index 16, output 1
+<Figure size 1200x500 with 2 Axes>
+
+Cell index 16, output 2
+Rainy filename: 0_rain.png
+Clean filename: 0_clean.png
+Rainy dimensions: (720, 480)
+Clean dimensions: (720, 480)
+
+
+Cell index 17, output 0
+Total matched pairs: 861
+Dimension mismatches: 0
+SUCCESS: All image pairs have matching dimensions!
+
+
+Cell index 18, output 0
+Total image pairs: 861
+Dimension mismatches: 0
+All image pairs have matching dimensions!
+
+
+Cell index 19, output 0
+Cloning into '/content/DeRaindrop'...
+remote: Enumerating objects: 29, done.
+remote: Counting objects: 100% (29/29), done.
+remote: Compressing objects: 100% (26/26), done.
+remote: Total 29 (delta 1), reused 20 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (29/29), 25.95 MiB | 24.00 MiB/s, done.
+Resolving deltas: 100% (1/1), done.
+
+Repository download/check completed!
+
+
+Cell index 20, output 0
+Checking pretrained weights...
+
+gen.pkl - 23.83 MB
+
+
+Cell index 21, output 0
+MODEL FILES:
+
+generator.py
+vgg_init.py
+__init__.py
+discriminator.py
+
+
+Cell index 22, output 0
+PyTorch version: 2.14.1+cu130
+Checkpoint exists: True
+
+Checkpoint type: <class 'collections.OrderedDict'>
+
+Number of entries: 70
+
+First 15 checkpoint entries:
+det_conv0.0.weight -> (32, 4, 3, 3)
+det_conv0.0.bias -> (32,)
+det_conv1.0.weight -> (32, 32, 3, 3)
+det_conv1.0.bias -> (32,)
+det_conv1.2.weight -> (32, 32, 3, 3)
+det_conv1.2.bias -> (32,)
+det_conv2.0.weight -> (32, 32, 3, 3)
+det_conv2.0.bias -> (32,)
+det_conv2.2.weight -> (32, 32, 3, 3)
+det_conv2.2.bias -> (32,)
+det_conv3.0.weight -> (32, 32, 3, 3)
+det_conv3.0.bias -> (32,)
+det_conv3.2.weight -> (32, 32, 3, 3)
+det_conv3.2.bias -> (32,)
+det_conv4.0.weight -> (32, 32, 3, 3)
+
+
+Cell index 23, output 0
+Selected device: cuda
+GPU: Tesla T4
+GPU memory: 14.56 GB
+
+
+Cell index 24, output 0
+Generator compatibility update completed!
+CUDA replacements: 3
+Original neural-network layers preserved.
+
+
+Cell index 25, output 0
+Generator architecture imported successfully!
+
+
+Cell index 26, output 0
+Pretrained model loaded successfully!
+Device: cuda
+Missing keys: []
+Unexpected keys: []
+
+
+Cell index 27, output 0
+Output type: <class 'tuple'>
+Output 0: <class 'list'>
+Output 1: torch.Size([1, 3, 64, 64])
+Output 2: torch.Size([1, 3, 128, 128])
+Output 3: torch.Size([1, 3, 256, 256])
+
+
+Cell index 28, output 0
+GPU available: True
+Device defined: True
+Model defined: True
+Generator defined: True
+
+
+Cell index 30, output 0
+Repository contents:
+['teaser', 'README.md', '.gitignore', 'demo', 'predict.py', 'weights', 'models', '.git', 'metrics.py']
+
+Available image files:
+Total images found: 11
+/content/DeRaindrop/teaser/demo.png
+/content/DeRaindrop/demo/output/case5.jpg
+/content/DeRaindrop/demo/output/case2.jpg
+/content/DeRaindrop/demo/output/case4.jpg
+/content/DeRaindrop/demo/output/case1.jpg
+/content/DeRaindrop/demo/output/case3.jpg
+/content/DeRaindrop/demo/input/case5.jpg
+/content/DeRaindrop/demo/input/case2.jpg
+/content/DeRaindrop/demo/input/case4.jpg
+/content/DeRaindrop/demo/input/case1.jpg
+/content/DeRaindrop/demo/input/case3.jpg
+
+
+Cell index 31, output 0
+    def forward(self, input):
+        batch_size, row, col = input.size(0), input.size(2), input.size(3)
+        mask = Variable(torch.ones(batch_size, 1, row, col)).to(input.device) / 2.
+        h = Variable(torch.zeros(batch_size, 32, row, col)).to(input.device) 
+        c = Variable(torch.zeros(batch_size, 32, row, col)).to(input.device)
+        mask_list = []
+        for i in range(ITERATION):
+            x = torch.cat((input, mask), 1)
+            x = self.det_conv0(x)
+            resx = x
+            x = F.relu(self.det_conv1(x) + resx)
+            resx = x
+            x = F.relu(self.det_conv2(x) + resx)
+            resx = x
+            x = F.relu(self.det_conv3(x) + resx)
+            resx = x
+            x = F.relu(self.det_conv4(x) + resx)
+            resx = x
+            x = F.relu(self.det_conv5(x) + resx)
+            x = torch.cat((x, h), 1)
+            i = self.conv_i(x)
+            f = self.conv_f(x)
+            g = self.conv_g(x)
+            o = self.conv_o(x)
+            c = f * c + i * g
+            h = o * F.tanh(c)
+            mask = self.det_conv_mask(h)
+            mask_list.append(mask)
+        x = torch.cat((input, mask), 1)
+        x = self.conv1(x)
+        res1 = x
+        x = self.conv2(x)
+        x = self.conv3(x)
+        res2 = x
+        x = self.conv4(x)
+        x = self.conv5(x)
+        x = self.conv6(x)
+        x = self.diconv1(x)
+        x = self.diconv2(x)
+        x = self.diconv3(x)
+        x = self.diconv4(x)
+        x = self.conv7(x)
+        x = self.conv8(x)
+        frame1 = self.outframe1(x)
+        x = self.deconv1(x)
+        x = x + res2
+        x = self.conv9(x)
+        frame2 = self.outframe2(x)
+        x = self.deconv2(x)
+        x = x + res1
+        x = self.conv10(x)
+        x = self.output(x)
+        return mask_list, frame1, frame2, x
+
+
+
+Cell index 33, output 0
+#PyTorch lib
+import torch
+import torch.nn as nn
+from torch.autograd import Variable
+import torch.utils.data as Data
+import torch.nn.functional as F
+import torchvision
+#Tools lib
+import numpy as np
+import cv2
+import random
+import time
+import os
+import argparse
+#Models lib
+from models import *
+#Metrics lib
+from metrics import calc_psnr, calc_ssim
+
+def get_args():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--mode", type=str)
+    parser.add_argument("--input_dir", type=str)
+    parser.add_argument("--output_dir", type=str)
+    parser.add_argument("--gt_dir", type=str)
+    args = parser.parse_args()
+    return args
+
+def align_to_four(img):
+    #print ('before alignment, row = %d, col = %d'%(img.shape[0], img.shape[1]))
+    #align to four
+    a_row = int(img.shape[0]/4)*4
+    a_col = int(img.shape[1]/4)*4
+    img = img[0:a_row, 0:a_col]
+    #print ('after alignment, row = %d, col = %d'%(img.shape[0], img.shape[1]))
+    return img
+
+
+def predict(image):
+    image = np.array(image, dtype='float32')/255.
+    image = image.transpose((2, 0, 1))
+    image = image[np.newaxis, :, :, :]
+    image = torch.from_numpy(image)
+    image = Variable(image).cuda()
+
+    out = model(image)[-1]
+
+    out = out.cpu().data
+    out = out.numpy()
+    out = out.transpose((0, 2, 3, 1))
+    out = out[0, :, :, :]*255.
+    
+    return out
+
+
+if __name__ == '__main__':
+    args = get_args()
+
+    model = Generator().cuda()
+    model.load_state_dict(torch.load('./weights/gen.pkl'))
+
+    if args.mode == 'demo':
+        input_list = sorted(os.listdir(args.input_dir))
+        num = len(input_list)
+        for i in range(num):
+            print ('Processing image: %s'%(input_list[i]))
+            img = cv2.imread(args.input_dir + input_list[i])
+            img = align_to_four(img)
+            result = predict(img)
+            img_name = input_list[i].split('.')[0]
+            cv2.imwrite(args.output_dir + img_name + '.jpg', result)
+
+    elif args.mode == 'test':
+        input_list = sorted(os.listdir(args.input_dir))
+        gt_list = sorted(os.listdir(args.gt_dir))
+        num = len(input_list)
+        cumulative_psnr = 0
+        cumulative_ssim = 0
+        for i in range(num):
+            print ('Processing image: %s'%(input_list[i]))
+            img = cv2.imread(args.input_dir + input_list[i])
+            gt = cv2.imread(args.gt_dir + gt_list[i])
+            img = align_to_four(img)
+            gt = align_to_four(gt)
+            result = predict(img)
+            result = np.array(result, dtype = 'uint8')
+            cur_psnr = calc_psnr(result, gt)
+            cur_ssim = calc_ssim(result, gt)
+            print('PSNR is %.4f and SSIM is %.4f'%(cur_psnr, cur_ssim))
+            cumulative_psnr += cur_psnr
+            cumulative_ssim += cur_ssim
+        print('In testing dataset, PSNR is %.4f and SSIM is %.4f'%(cumulative_psnr/num, cumulative_ssim/num))
+
+    else:
+        print ('Mode Invalid!')
+
+
+
+Cell index 34, output 0
+<Figure size 2000x500 with 5 Axes>
+
+Cell index 36, output 0
+Restoration function created successfully!
+
+
+Cell index 37, output 0
+Image restoration successful!
+Original shape: (480, 720, 3)
+Restored shape: (480, 720, 3)
+Attention map shape: (480, 720)
+Processing time: 0.485 seconds
+
+
+Cell index 38, output 0
+<Figure size 2000x700 with 3 Axes>
+
+Cell index 40, output 0
+Output directories created successfully!
+
+
+Cell index 41, output 0
+case1.jpg: completed in 0.448s
+case2.jpg: completed in 0.396s
+case3.jpg: completed in 0.394s
+case4.jpg: completed in 0.387s
+case5.jpg: completed in 0.388s
+
+Batch restoration completed!
+
+
+Cell index 41, output 1
+       Image  Width  Height  Processing_Time_s
+0  case1.jpg    720     480             0.4482
+1  case2.jpg    720     480             0.3959
+2  case3.jpg    720     480             0.3943
+3  case4.jpg    720     480             0.3868
+4  case5.jpg    720     480             0.3880
+
+Cell index 42, output 0
+<Figure size 1800x2000 with 15 Axes>
+
+Cell index 43, output 0
+Total images processed: 5
+Total processing time: 2.013 seconds
+Average time per image: 0.403 seconds
+Estimated processing rate: 2.48 images/sec
+
+
+Cell index 45, output 0
+{
+    "project": "Raindrop and Rain-Streak Removal",
+    "experiment": "DeRaindrop Demo Batch Restoration",
+    "model": "Pretrained DeRaindrop Generator",
+    "checkpoint": "gen.pkl",
+    "dataset": "DeRaindrop Demo Images",
+    "condition": "Daytime",
+    "degradation": "Lens Raindrops",
+    "number_of_images": 5,
+    "image_width": 720,
+    "image_height": 480,
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "pytorch_version": "2.14.1+cu130",
+    "average_time_seconds": 0.40264,
+    "total_time_seconds": 2.0132,
+    "images_per_second": 2.483608185972581,
+    "date": "2026-11-29T12:59:18.529786"
+}
+
+
+Cell index 46, output 0
+attention_maps/case1.npy | 1350.12 KB
+attention_maps/case1.png | 483.02 KB
+attention_maps/case2.npy | 1350.12 KB
+attention_maps/case2.png | 551.95 KB
+attention_maps/case3.npy | 1350.12 KB
+attention_maps/case3.png | 495.01 KB
+attention_maps/case4.npy | 1350.12 KB
+attention_maps/case4.png | 483.36 KB
+attention_maps/case5.npy | 1350.12 KB
+attention_maps/case5.png | 465.60 KB
+comparisons/demo_comparison.png | 11843.63 KB
+experiment_info.json | 0.59 KB
+processing_results.csv | 0.16 KB
+restored/case1.png | 643.38 KB
+restored/case2.png | 721.77 KB
+restored/case3.png | 713.56 KB
+restored/case4.png | 688.86 KB
+restored/case5.png | 630.70 KB
+
+
+Cell index 47, output 0
+<IPython.core.display.Javascript object>
+
+Cell index 47, output 1
+<IPython.core.display.Javascript object>

@@ -1,0 +1,202 @@
+Extracted saved notebook outputs; not a fresh execution. Cell indices are zero-based. Personal Drive paths omitted.
+
+Cell index 2, output 0
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+PyTorch: 2.14.1+cpu
+Device: cpu
+Test A exists: True
+Test B ZIP exists: True
+Environment setup completed!
+
+
+Cell index 3, output 0
+YOLOv8n loaded successfully!
+Dependencies ready!
+
+
+Cell index 4, output 0
+Pretrained model loaded successfully!
+Device: cpu
+Missing keys: []
+Unexpected keys: []
+
+
+Cell index 5, output 0
+Validating Test B:   0%|          | 0/249 [00:00<?, ?it/s]
+
+Cell index 5, output 1
+
+Dataset validation results
+==================================================
+Rainy images: 249
+Clean images: 249
+Matched pairs: 249
+Valid pairs: 249
+Invalid pairs: 0
+
+Unmatched rainy IDs: set()
+Unmatched clean IDs: set()
+
+Image resolutions:
+(720, 480) : 127 pairs
+(720, 540) : 33 pairs
+(721, 540) : 59 pairs
+(720, 541) : 7 pairs
+(720, 542) : 1 pairs
+(732, 543) : 1 pairs
+(720, 481) : 2 pairs
+(722, 540) : 4 pairs
+(722, 541) : 2 pairs
+(733, 546) : 1 pairs
+(723, 540) : 1 pairs
+(721, 480) : 3 pairs
+(736, 546) : 1 pairs
+(721, 542) : 1 pairs
+(732, 551) : 1 pairs
+(721, 541) : 2 pairs
+(721, 481) : 1 pairs
+(721, 482) : 1 pairs
+(730, 549) : 1 pairs
+
+Invalid IDs: []
+
+Dataset validation completed!
+
+
+Cell index 6, output 0
+Indexing Test A:   0%|          | 0/58 [00:00<?, ?it/s]
+
+Cell index 6, output 1
+Checking potential overlap:   0%|          | 0/249 [00:00<?, ?it/s]
+
+Cell index 6, output 2
+
+Dataset overlap analysis
+==================================================
+Test A pairs indexed: 58
+Valid Test B pairs: 249
+Potential overlapping pairs: 24
+Remaining candidate pairs: 225
+
+
+Cell index 6, output 3
+    Test_B_ID Candidate_Test_A_ID  Rain_Hash_Distance  Clean_Hash_Distance  \
+10         10                  54                   0                    0   
+30         30                  14                   0                    0   
+48         48                  11                   0                    0   
+44         44                  13                   0                    0   
+50         50                  37                   0                    0   
+89         89                  50                   0                    0   
+72         72                   5                   0                    0   
+69         69                   7                   0                    0   
+85         85                   2                   0                    0   
+103       103                  46                   0                    0   
+
+     Total_Distance  Potential_Overlap  
+10                0               True  
+30                0               True  
+48                0               True  
+44                0               True  
+50                0               True  
+89                0               True  
+72                0               True  
+69                0               True  
+85                0               True  
+103               0               True  
+
+Cell index 6, output 4
+
+Overlap analysis saved successfully!
+
+
+Cell index 7, output 0
+Verifying overlap:   0%|          | 0/24 [00:00<?, ?it/s]
+
+Cell index 7, output 1
+   Test_B_ID Test_A_ID  Rain_SSIM  Clean_SSIM  High_Similarity_Overlap
+0         10        54     1.0000      1.0000                     True
+1         22        24     0.9930      0.9933                     True
+2         30        14     1.0000      1.0000                     True
+3         44        13     1.0000      1.0000                     True
+4         48        11     1.0000      1.0000                     True
+5         50        37     1.0000      1.0000                     True
+6         69         7     1.0000      1.0000                     True
+7         72         5     1.0000      1.0000                     True
+8         85         2     1.0000      1.0000                     True
+9         89        50     1.0000      1.0000                     True
+10        91        33     0.9909      0.9938                     True
+11       102        27     1.0000      1.0000                     True
+12       103        46     0.9873      0.9935                     True
+13       136        28     0.9939      0.9951                     True
+14       140        47     1.0000      1.0000                     True
+15       164        39     0.9945      0.9960                     True
+16       169         8     0.9922      0.9922                     True
+17       171        52     1.0000      1.0000                     True
+18       178        57     1.0000      1.0000                     True
+19       183        55     1.0000      1.0000                     True
+20       192        22     1.0000      1.0000                     True
+21       207         9     1.0000      1.0000                     True
+22       212        31     1.0000      1.0000                     True
+23       215        51     1.0000      1.0000                     True
+
+Cell index 7, output 2
+
+Overlap verification summary
+==================================================
+Potential overlaps: 24
+High-similarity overlaps: 24
+Candidates requiring manual review: 0
+
+
+Cell index 9, output 0
+Full Test B: 249
+Overlapping pairs: 24
+Overlap-filtered Test B: 225
+Recovery successful!
+
+
+Cell index 10, output 0
+PyTorch version: 2.14.1+cpu
+CUDA available: False
+CUDA version: None
+
+
+Cell index 11, output 0
+Device: cpu
+predict.py:44: image = Variable(image).cuda()
+predict.py:59: model = Generator().cuda()
+generator.py:157: mask = Variable(torch.ones(batch_size, 1, row, col)).cuda() / 2.
+generator.py:158: h = Variable(torch.zeros(batch_size, 32, row, col)).cuda()
+generator.py:159: c = Variable(torch.zeros(batch_size, 32, row, col)).cuda()
+vgg_init.py:21: vgg_model = torchvision.models.vgg16(pretrained = True).cuda()
+
+
+Cell index 12, output 0
+Generator successfully modified!
+Pretrained weights loaded!
+Model device: cpu
+CPU setup completed!
+
+
+Cell index 13, output 0
+Image 0: 29.95 seconds
+Image 1: 27.72 seconds
+Image 2: 29.98 seconds
+Image 3: 25.65 seconds
+Image 4: 29.50 seconds
+
+==================================================
+CPU BENCHMARK RESULTS
+==================================================
+Images restored: 5
+Average time/image: 28.56 seconds
+Estimated remaining time: 116.14 minutes
+Restored images saved successfully!
+
+
+Cell index 14, output 0
+CPU/GPU consistency SSIM: 0.9999998080178609
+
+
+Cell index 14, output 1
+CPU Restoration:   0%|          | 0/249 [00:00<?, ?it/s]
