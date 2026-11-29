@@ -1,3 +1,22 @@
+## Executed Experimental Notebooks
+
+The following notebooks contain the implementation,
+saved execution outputs, visualizations and experimental results.
+
+| Notebook | View in Google Colab |
+|---|---|
+| 01 - Project Setup | [Open in Colab](https://colab.research.google.com/github/sameer260-debug/Raindrop-Rain-Streak-Removal/blob/main/01_Project_Setup.ipynb) |
+| 02 - Restoration Evaluation | [Open in Colab](https://colab.research.google.com/github/sameer260-debug/Raindrop-Rain-Streak-Removal/blob/main/02_Dataset_and_Restoration_Evaluation.ipynb) |
+| 03 - YOLO Object Detection | [Open in Colab](https://colab.research.google.com/github/sameer260-debug/Raindrop-Rain-Streak-Removal/blob/main/03_YOLO_Object_Detection_Evaluation.ipynb) |
+| 04 - Extended Dataset Evaluation | [Open in Colab](https://colab.research.google.com/github/sameer260-debug/Raindrop-Rain-Streak-Removal/blob/main/04_Extended_Dataset_Evaluation.ipynb) |
+
+**Note:** Due to embedded experimental images and saved
+execution outputs, GitHub's notebook preview may fail to
+render large notebooks. Please use the Google Colab links
+above to view the notebooks and their saved results.
+
+
+
 # P04. Raindrop and Rain-Streak Removal for Day and Night Outdoor Cameras
 Computer Vision UCS532
 
@@ -36,3 +55,4 @@ Detection errors 22 to 15; 10 improved, 44 unchanged, 4 degraded. Wilcoxon p=0.0
 
 ## AI declaration
 OpenAI ChatGPT assisted with code development, debugging, experimental workflow, analysis, documentation and presentation/report preparation. Original experimental inference was executed by the author. The portable reproduction script was AI-assisted and is awaiting end-to-end validation.
+
