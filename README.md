@@ -53,6 +53,80 @@ Original Colab Tesla T4, PyTorch 2.14.1+cu130, Ultralytics 8.4.220. Test A resto
 
 Detection errors 22 to 15; 10 improved, 44 unchanged, 4 degraded. Wilcoxon p=0.0896, sign test p=0.1796; not significant at 0.05. Proxy metrics are not ground-truth mAP. No internal GAN ablation; only restoration on/off. Test B overlap screening is not proof of independence. GPU quota interrupted extended evaluation.
 
+
+## Extended Test B Evaluation — Completed
+
+The extended evaluation was completed on 30 November 2026.
+
+A total of 249 paired images were evaluated. After excluding
+24 detected overlapping pairs with Test A, an overlap-filtered
+subset of 225 image pairs was evaluated separately.
+
+### Restoration Results
+
+| Dataset | Images | Rainy PSNR | Restored PSNR | Rainy SSIM | Restored SSIM |
+|---|---:|---:|---:|---:|---:|
+| Test A | 58 | 23.8171 | 30.9860 | 0.8449 | 0.9108 |
+| Full Test B | 249 | 21.4183 | 24.7537 | 0.7501 | 0.8009 |
+| Filtered Test B | 225 | 21.1684 | 24.1728 | 0.7401 | 0.7895 |
+
+### Downstream Object Detection
+
+| Dataset | Rainy Proxy F1 | Restored Proxy F1 |
+|---|---:|---:|
+| Test A | 0.8167 | 0.8760 |
+| Full Test B | 0.7191 | 0.7950 |
+| Filtered Test B | 0.7098 | 0.7882 |
+
+On filtered Test B, restoration reduced detection errors
+from 148 to 108, representing a 27.03% reduction.
+
+Statistical analysis of paired detection error reductions:
+
+- Wilcoxon p-value: 0.000553
+- Sign test p-value: 0.000535
+- Bootstrap 95% CI: [0.084444, 0.275556]
+
+### Experimental Figures
+
+![PSNR Comparison](results/test_b/final/psnr_comparison.png)
+
+![SSIM Comparison](results/test_b/final/ssim_comparison.png)
+
+![Proxy F1 Comparison](results/test_b/final/proxy_f1_comparison.png)
+
+### Detailed Results
+
+- [Final tables and figures](results/test_b/final/)
+- [Restoration success and failure cases](results/test_b/final/restoration_success_failure.png)
+- [Detection success and failure cases](results/test_b/final/detection_success_failure.png)
+- [YOLO predictions](results/yolo_test_b/)
+- [Experiment log](results/test_b/final/experiment_log.json)
+
+### Hardware and Reproducibility
+
+- Random seed: 42
+- GPU: NVIDIA Tesla T4
+- Previously restored CPU images: 145
+- Newly restored GPU images: 104
+- GPU restoration runtime: 53 seconds for 104 images
+- YOLO inference runtime: 34.66 seconds for 747 images
+- Mean CPU-GPU consistency SSIM: 0.9999998321 (5 samples)
+
+The extended experiment is documented in Notebook 04.
+
+### Limitations
+
+Detection metrics use clean-image YOLO predictions as proxy
+references rather than human-annotated ground truth.
+Overlap filtering does not guarantee complete dataset independence.
+Nighttime and rain-streak performance remain unvalidated.
+CPU-GPU consistency was verified on five sampled images.
+Exact Test A and Test B YOLO preprocessing equivalence remains
+unverified. The original reproduction script has not been
+extended to reproduce the new Test B experiments.
+
+
 ## AI declaration
 OpenAI ChatGPT assisted with code development, debugging, experimental workflow, analysis, documentation and presentation/report preparation. Original experimental inference was executed by the author. The portable reproduction script was AI-assisted and is awaiting end-to-end validation.
 
