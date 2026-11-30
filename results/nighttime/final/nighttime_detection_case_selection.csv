@@ -1,0 +1,5 @@
+image_id,rainy,restored,Error_Reduction,Case
+00084_00010.png,3,1,2,Success
+00085_00022.png,1,0,1,Success
+00135_00016.png,0,2,-2,Failure
+00016_00030.png,0,1,-1,Failure

@@ -1,0 +1,58 @@
+{
+    "experiment": "Nighttime Raindrop Removal Evaluation",
+    "random_seed": 42,
+    "dataset": "RaindropClarity",
+    "dataset_url": "https://huggingface.co/datasets/JacobLinCool/RaindropClarity",
+    "dataset_subset": "NightRainDrop_Train",
+    "evaluation_protocol": "Zero-shot evaluation of pretrained model",
+    "evaluated_pairs": 100,
+    "represented_scenes": 100,
+    "training_performed": false,
+    "restoration_model": "Attentive GAN",
+    "model_repository": "https://github.com/rui1996/DeRaindrop",
+    "checkpoint": "weights/gen.pkl",
+    "detection_model": "YOLOv8n",
+    "hardware": "Tesla T4",
+    "python_version": "3.13.16",
+    "torch_version": "2.14.1+cu130",
+    "ultralytics_version": "8.4.222",
+    "opencv_version": "4.14.0",
+    "restoration_results": {
+        "rainy_psnr": 21.9344,
+        "restored_psnr": 21.5651,
+        "mean_psnr_gain": -0.3692,
+        "rainy_ssim": 0.6174,
+        "restored_ssim": 0.6198,
+        "mean_ssim_gain": 0.0024,
+        "psnr_improved_images": 30,
+        "psnr_degraded_images": 70,
+        "total_runtime_seconds": 64.86,
+        "mean_gpu_inference_seconds": 0.3364
+    },
+    "detection_results": {
+        "rainy_f1": 0.1644,
+        "restored_f1": 0.1882,
+        "rainy_errors": 61,
+        "restored_errors": 69,
+        "improved_images": 8,
+        "unchanged_images": 76,
+        "degraded_images": 16,
+        "wilcoxon_p": 0.146471,
+        "sign_test_p": 0.15159,
+        "bootstrap_ci": [
+            -0.19,
+            0.03
+        ],
+        "runtime_seconds": 8.08,
+        "processed_images": 300
+    },
+    "limitations": [
+        "Paired samples selected from the dataset training split",
+        "Official nighttime test split lacks paired clean references",
+        "Detection metrics use clean-image predictions as proxy labels",
+        "Nighttime restoration does not consistently improve PSNR",
+        "Detection error changes are not statistically significant",
+        "Separate rain-streak removal is not evaluated"
+    ],
+    "log_created_at": "2026-11-30T09:22:42.298847"
+}

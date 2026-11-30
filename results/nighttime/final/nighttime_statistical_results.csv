@@ -1,0 +1,2 @@
+Dataset,Images,Improved,Unchanged,Degraded,Mean_Error_Reduction,Wilcoxon_p,Sign_Test_p,Bootstrap_CI_Lower,Bootstrap_CI_Upper
+Nighttime,100,8,76,16,-0.08,0.14647136851949147,0.15158963203430176,-0.19,0.03
