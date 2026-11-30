@@ -127,6 +127,51 @@ unverified. The original reproduction script has not been
 extended to reproduce the new Test B experiments.
 
 
+## Brightness-Based Robustness Evaluation
+
+The 225 overlap-filtered Test B images were divided into
+three equal groups of 75 images based on mean grayscale
+brightness of the clean reference images.
+
+| Metric | Low | Medium | High |
+|---|---:|---:|---:|
+| Image pairs | 75 | 75 | 75 |
+| Rainy PSNR | 21.4492 | 20.5392 | 21.5169 |
+| Restored PSNR | 24.6915 | 24.9695 | 22.8575 |
+| PSNR gain (dB) | 3.2423 | 4.4303 | 1.3406 |
+| Rainy SSIM | 0.7376 | 0.7539 | 0.7287 |
+| Restored SSIM | 0.7894 | 0.8298 | 0.7492 |
+| Rainy Proxy F1 | 0.7640 | 0.6289 | 0.7536 |
+| Restored Proxy F1 | 0.8229 | 0.7488 | 0.8030 |
+| Detection error reduction | 26.19% | 29.17% | 23.53% |
+
+Restoration improved average PSNR, SSIM and proxy F1
+across all three brightness groups. Medium-brightness
+images exhibited the largest improvements.
+
+### Brightness Robustness Figures
+
+![PSNR](results/test_b/final/brightness_psnr.png)
+
+![SSIM](results/test_b/final/brightness_ssim.png)
+
+![Proxy F1](results/test_b/final/brightness_proxy_f1.png)
+
+### Detailed Results
+
+- [Brightness evaluation results](results/test_b/final/brightness_robustness_results.csv)
+- [Brightness group assignments](results/test_b/final/brightness_group_assignments.csv)
+- [Scene brightness analysis](results/test_b/final/scene_brightness_analysis.csv)
+
+### Scientific Limitations
+
+This exploratory evaluation uses relative scene brightness,
+not verified day/night labels. Genuine nighttime and
+rain-streak removal performance remain unvalidated.
+Detection metrics use clean-image YOLO predictions
+rather than human-annotated ground truth.
+
+
 ## AI declaration
 OpenAI ChatGPT assisted with code development, debugging, experimental workflow, analysis, documentation and presentation/report preparation. Original experimental inference was executed by the author. The portable reproduction script was AI-assisted and is awaiting end-to-end validation.
 
