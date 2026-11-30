@@ -1,0 +1,4 @@
+group,images,min_brightness,max_brightness,rainy_psnr,restored_psnr,psnr_gain,rainy_ssim,restored_ssim,ssim_gain,rainy_F1,rainy_errors,restored_F1,restored_errors,F1_gain
+Low,75,37.4986,117.0029,21.4492,24.6915,3.2423,0.7376,0.7894,0.0517,0.764,42,0.8229,31,0.0588
+Medium,75,117.0724,137.1595,20.5392,24.9695,4.4303,0.7539,0.8298,0.0759,0.6289,72,0.7488,51,0.1199
+High,75,137.1713,226.6881,21.5169,22.8575,1.3406,0.7287,0.7492,0.0205,0.7536,34,0.803,26,0.0494

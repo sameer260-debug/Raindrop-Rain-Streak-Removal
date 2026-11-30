@@ -1,0 +1,6 @@
+Transcribed from user-provided Colab outputs; not a fresh execution log.
+Seed 42; Tesla T4. Model missing/unexpected keys: none.
+Test B: 145 existing valid restorations; 104 newly restored on GPU, 0 failures, 53.0 seconds, 0.51 s/image. 249 evaluated, 0 failures. 24 detected overlaps excluded; 225 retained.
+YOLO: 747 images, 834 detections (clean 286, rainy 273, restored 275); runtime 34.66 s, 0.0464 s/image.
+CPU/GPU consistency: five samples; mean SSIM 0.999999832140724, mean absolute pixel difference 2.8442217e-05, max difference 1.0.
+Brightness: 225 images, three groups of 75; all group mean metrics improved. See tables.

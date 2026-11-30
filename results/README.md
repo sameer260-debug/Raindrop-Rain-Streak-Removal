@@ -1,10 +1,11 @@
 # Experimental results
 
-Figures are extracted unchanged from saved notebook outputs. Tables transcribe saved aggregate results (not fresh inference). Logs are extracted saved outputs, including warnings and incomplete runs; personal Drive paths and author name are omitted. Figure provenance is in `tables/figure_sources.csv`. Restoration tables: notebook 02 cells 41, 55–56; detection and statistics: notebook 03 cells 46 and 53; extended status: notebook 04 cells 9, 13–14 (zero-based).
+[Project repository](https://github.com/sameer260-debug/Raindrop-Rain-Streak-Removal)
 
-Test A: 58 pairs. Detection metrics are proxies against clean-image YOLO predictions, not human annotations. Statistical tests are not significant at 0.05. Test B restoration/evaluation is incomplete; no final Test B metrics are claimed. Best/worst restoration figure is based on PSNR change, not necessarily outright failure.
+- `tables/`: original Test A/B tables and consolidated cross-dataset results, statistics and runtimes. Consolidated tables are transcribed from reported notebook results, not fresh inference.
+- `figures/`: saved Test A/B experimental figures.
+- `logs/`: saved Test A/B evidence; earlier status logs are historical.
+- `checkpoints/`: original download links.
+- [Nighttime evidence](https://github.com/sameer260-debug/Raindrop-Rain-Streak-Removal/tree/main/results/nighttime) and [Rain100H evidence](https://github.com/sameer260-debug/Raindrop-Rain-Streak-Removal/tree/main/results/rainstreak): retain the already uploaded folders or merge the original experiment ZIPs locally. These raw evidence folders were not available in this package.
 
-## Checkpoint links
-- DeRaindrop pretrained generator: https://github.com/rui1996/DeRaindrop (weights/gen.pkl).
-- YOLOv8n pretrained weights: https://github.com/ultralytics/ultralytics (yolov8n.pt).
-No checkpoint or dataset archive included. Links are taken from project documentation and were not tested here. Qualitative figures contain dataset examples; verify redistribution permission before public upload.
+Seed 42; NVIDIA Tesla T4. Detection metrics use clean-image YOLO predictions as proxy references, not human labels. Filtered Test B is a subset of full Test B. Rain100H is synthetic; exact download mirror unverified. `bash run_all.sh` reproduces Test A only.

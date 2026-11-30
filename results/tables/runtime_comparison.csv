@@ -1,0 +1,11 @@
+Experiment,Images or pairs,Wall seconds,Mean inference seconds per image
+Test A GAN,58,20.0499,0.3457
+Test A YOLO,174,14.28,
+Test B GPU restoration,104,53,
+Test B YOLO,747,34.66,
+Nighttime restoration,100,64.86,0.3364
+Nighttime YOLO,300,8.08,0.0269
+Rain100H both restorers,100,88.66,
+Rain100H GAN,100,,0.1562
+Rain100H Restormer,100,,0.5405
+Rain100H YOLO,400,11.19,0.028

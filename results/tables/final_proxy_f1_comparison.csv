@@ -1,0 +1,4 @@
+dataset,images,rainy_F1,restored_F1
+Test A,58,0.8167,0.876
+Full Test B,249,0.7191,0.795
+Filtered Test B,225,0.7098,0.7882

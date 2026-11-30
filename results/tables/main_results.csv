@@ -1,0 +1,7 @@
+Metric,Rainy,Restored
+PSNR (dB),23.8171,30.986
+SSIM,0.8449,0.9108
+Proxy precision,0.8033,0.8548
+Proxy recall,0.8305,0.8983
+Proxy F1,0.8167,0.876
+Mean matched IoU,0.9464,0.9657

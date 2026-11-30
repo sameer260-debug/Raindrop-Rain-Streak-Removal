@@ -1,0 +1,4 @@
+dataset,images,rainy_psnr,restored_psnr,rainy_ssim,restored_ssim,psnr_gain,ssim_gain
+Test A,58,23.8171,30.986,0.8449,0.9108,7.1689,0.0659
+Full Test B,249,21.4183,24.7537,0.7501,0.8009,3.3354,0.0508
+Filtered Test B,225,21.1684,24.1728,0.7401,0.7895,3.0044,0.0494
