@@ -1,0 +1,33 @@
+{
+    "experiment": "Extended Test B Evaluation",
+    "date": "2026-11-30T07:10:24.500367",
+    "random_seed": 42,
+    "gpu": "Tesla T4",
+    "restoration_model": "Pretrained Attentive GAN",
+    "detection_model": "YOLOv8n",
+    "full_test_b_pairs": 249,
+    "detected_overlapping_pairs": 24,
+    "filtered_test_b_pairs": 225,
+    "previous_cpu_restorations": 145,
+    "new_gpu_restorations": 104,
+    "gpu_restoration_runtime_seconds": 53.0,
+    "gpu_restoration_seconds_per_image": 0.51,
+    "cpu_gpu_mean_ssim": 0.999999832140724,
+    "yolo_images_processed": 747,
+    "yolo_total_detections": 834,
+    "yolo_runtime_seconds": 34.66,
+    "confidence_threshold": 0.25,
+    "nms_iou_threshold": 0.45,
+    "matching_iou_threshold": 0.5,
+    "yolo_image_size": 640,
+    "yolo_rect": false,
+    "filtered_test_b_wilcoxon_p": 0.000553,
+    "evaluation_type": "Clean-image detection proxy",
+    "limitations": [
+        "No human-annotated detection ground truth",
+        "Overlap filtering cannot guarantee independence",
+        "Nighttime and rain-streak performance not validated",
+        "CPU-GPU consistency checked on five sampled images",
+        "Test A and Test B preprocessing equivalence not fully verified"
+    ]
+}
