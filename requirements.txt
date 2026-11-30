@@ -1,13 +1,27 @@
 # Install CUDA-enabled torch/torchvision for your platform first if using GPU.
+
+# Deep learning
 torch==2.14.1
 torchvision
+ultralytics==8.4.220
+einops
+
+# Numerical computation and statistical analysis
 numpy==2.4.6
 pandas==2.2.3
-matplotlib==3.10.0
-ultralytics==8.4.220
+scipy
+
+# Image processing
 opencv-python
 scikit-image
-scipy
 Pillow
-tqdm
+
+# Visualization
+matplotlib==3.10.0
+
+# Dataset and checkpoint downloads
 gdown
+huggingface_hub
+
+# Progress monitoring
+tqdm
