@@ -1,0 +1,5 @@
+image_id,gan,rainy,restormer,Error_Reduction,Case
+68,13,15,4,11,Success
+35,6,9,1,8,Success
+4,0,0,5,-5,Failure
+5,2,2,4,-2,Failure

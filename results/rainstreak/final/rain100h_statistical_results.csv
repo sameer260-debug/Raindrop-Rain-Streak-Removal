@@ -1,0 +1,4 @@
+Baseline,Method,Images,Improved,Unchanged,Degraded,Mean_Error_Reduction,Wilcoxon_p,Sign_Test_p,Bootstrap_CI_Lower,Bootstrap_CI_Upper
+rainy,gan,100,7,80,13,-0.04,0.38610669095577943,0.26317596435546875,-0.15,0.08
+rainy,restormer,100,57,32,11,1.17,8.27642244627786e-08,1.2750032374450517e-08,0.76,1.61
+gan,restormer,100,60,30,10,1.21,9.563365991193645e-09,8.004823399455647e-10,0.8397500000000002,1.6
