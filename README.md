@@ -172,6 +172,22 @@ Detection metrics use clean-image YOLO predictions
 rather than human-annotated ground truth.
 
 
+## Reproducibility Verification
+
+The main Test A results were successfully reproduced
+in Google Colab using:
+
+```bash
+bash run_all.sh
+```
+
+All six reported metrics matched the original experimental
+results to four decimal places.
+
+The reproduction command covers the main Test A results.
+Extended Test B and brightness robustness experiments
+are documented separately in Notebook 04.
+
 ## AI declaration
 OpenAI ChatGPT assisted with code development, debugging, experimental workflow, analysis, documentation and presentation/report preparation. Original experimental inference was executed by the author. The portable reproduction script was AI-assisted and is awaiting end-to-end validation.
 
